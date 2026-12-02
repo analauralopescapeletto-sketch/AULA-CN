@@ -105,7 +105,6 @@ O material da disciplina inclui ainda bases numéricas, ponto fixo e método bab
 ├── 03-zeros-de-funcoes/                   Atividade 3: bisseção, Newton e secante
 ├── 04-sistemas-lineares/                  Eliminação de Gauss sem e com pivoteamento
 ├── 05-interpolacao/                       Interpolação polinomial e tarefa da barra aquecida
-├── CRIANDO GITHUB                         Material de apoio da criação do repositório
 └── requirements.txt
 ```
 
